@@ -1,0 +1,16 @@
+Admin Created Public & Private repos in GitHub is created
+User need to have account in Github.
+Public Repo can be given access to Public Report
+If the user is not registered, they should register.
+Once they login, redirected to Form where additional Git user name. 
+WHere we show the Repo resources.
+
+If the user doesn't exist in GitHub. So access denied.
+If user exists, for Private repo access link is shared with the customer and expiry date is set to 90days.
+User can accept the invitation and access the repo.
+
+MyMCHP need to have a form, which will allow the user the select the 
+Check if customer info is shared to Salesforce  (Long Term)
+GitHub account maynot be necessary to download the files (AEM files)
+Token expiry longer than 90 days...or Never expiry...if less than 1 year, generate a new token to be generated  (Pay the license for people accessing your private repository)
+Readme
